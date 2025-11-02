@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:ClientApp.ViewModels"
+             x:Class="ClientApp.Views.ActionPage"
+             Title="Action">
+
+	<ContentPage.BindingContext>
+		<vm:ActionViewModel />
+	</ContentPage.BindingContext>
+
+	<StackLayout Padding="20" Spacing="15">
+		<Entry Placeholder="Action Name" Text="{Binding ActionName}" />
+		<Button Text="Submit" Command="{Binding SubmitActionCommand}" />
+	</StackLayout>
+</ContentPage>
+
